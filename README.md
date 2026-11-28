@@ -10,6 +10,7 @@ Lab safety package for a small pharmaceutical R&D site (~200 employees).
 | `docs/requirements.md` | Full requirements for the lab safety management app: roles for a 200-employee setup, modules (incidents, training/LMS, chemical inventory & SDS, inspections, CAPA, dashboard), non-functional requirements, suggested stack, and phasing. |
 | `docs/claude-code-prompt.md` | A ready-to-paste prompt for Claude Code to build the production app from these documents. |
 | `dashboard/index.html` | Working dashboard prototype — self-contained, no build step or dependencies. |
+| `office-hub/` | **Office Hub** — Laravel 13 web + phone app for daily HR, finance and admin work. See `office-hub/README.md`. |
 
 ## Dashboard
 
