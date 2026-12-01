@@ -1,0 +1,166 @@
+================================================================
+ CHEMISTRY BILLING LEDGER — self-hosted on Apache (port 81)
+================================================================
+
+WHAT'S IN THIS FOLDER
+  install.sh      ONE-COMMAND installer (does everything below for you).
+  index.html      The app (Morepen-branded). Open this in a browser.
+  api.php         Tiny server endpoint that stores the data on the machine.
+  seed.json       Starting data — loaded once, on the very first run.
+  data/           Where the live ledger + backups are written (created/managed
+                  automatically). Protected from direct web access by data/.htaccess.
+
+LOGINS (change the passwords after first run — see Users tab)
+  root   / mpdr@1234#   → Admin: full access (projects, costs, invoices,
+                          settings) + the Users tab to add/remove people.
+  user1  / 1111         → Updater: sees the Progress tab only, and can update
+                          each project's % complete, steps done (e.g. 6/10),
+                          and last / this / next month deliverables. Cannot see
+                          or change any costs, budgets, invoices or settings —
+                          enforced on the server, not just hidden in the browser.
+  Add more users from the Users tab (root only). Roles: Admin or Updater.
+
+UPDATING TO A NEW VERSION LATER
+  Only index.html is the app. To ship a new version, replace index.html on the
+  server — api.php, seed.json and the data/ folder stay untouched, so all
+  saved data and user logins carry over. (Keep dated copies, e.g.
+  index_v3_06Sep26.html, and copy the latest to index.html.)
+
+WHAT'S NEW IN v6 (01 Dec 2026) — billing grouped into TWO invoices a month
+  • One combined invoice for all standard-format departments (API + SSD) and a
+    separate invoice for study-format departments (NCE). Grouping follows each
+    department's invoice format, so a new standard dept joins the combined
+    invoice automatically and a new study dept is billed on the study invoice.
+  • Register → "Generate invoices" now creates up to 2 invoices per month
+    (groups shown as "API + SSD" and "NCE"). Totals, GST, aging & dues are
+    the same as before. They're just split into 2 invoices instead of 3.
+  • Invoice no. is typed by hand (no more auto-suggested numbers) and there is
+    a new free-text Tag (e.g. PO / reference). Both are editable inline in the
+    Register table, can be entered on the Monthly tab, and print on the
+    invoice ("Invoice No:" and "Tag/Ref:").
+  • Monthly tab: "Department" selector replaced by "Invoice group".
+  • Existing data is kept: older per-department register entries stay as they
+    were (shown under their department name) and are not billed again.
+    Entry, Projects, Dashboard, Receipts, logins/roles: unchanged.
+
+WHAT'S NEW IN v5 (all additive — nothing removed)
+  • Register tab (admin): one-click "Generate invoices for a month" creates an
+    invoice for every billing dept that has amounts that month (API + NCE, and
+    SSD if it has data); skips any already generated; advances invoice numbers.
+  • Invoice register: every issued invoice stored (no., date, dept, month,
+    subtotal, GST, total) with a Paid / Partial / Unpaid status + delete.
+  • Aging & dues: Invoiced vs Received vs Outstanding, with 0–30 / 31–60 /
+    61–90 / 90+ buckets (oldest invoices settled first) and an open-invoice list.
+  • Monthly tab: new "Save to register" button to file the previewed invoice.
+
+WHAT'S NEW IN v4 (all additive — nothing removed)
+  • Receipts tab (admin): log actual payments received, several per project per
+    month, each with date, amount, mode, reference and note.
+  • Dashboard "Billing vs collections (by month)": Raised vs Collected vs Due,
+    plus cumulative due. (Raised = the per-month amounts you already enter;
+    Collected = the receipts you log.) Existing tiles/charts are unchanged.
+  • Updaters still see only Progress and cannot touch receipts (server-enforced).
+
+WHY A .php FILE (not just .html)
+  A web page by itself cannot write to the server's disk — so if it used only
+  browser storage, every person would see their OWN copy and nobody would share
+  data. api.php gives ONE shared ledger on the server that everyone reads and
+  writes. PHP is standard on Apache; you just need the PHP module installed.
+
+################################################################
+#  EASIEST WAY — run the installer (Ubuntu/Debian or RHEL)
+################################################################
+  Unzip this folder onto the Linux server, then:
+
+      cd morepen-ledger
+      sudo bash install.sh
+
+  That installs Apache + PHP, copies the app, sets permissions, handles the
+  firewall + SELinux, listens on port 81, and restarts Apache. When it finishes
+  it prints the exact URL to share (http://<server-ip>:81/).
+
+  Options:
+      sudo bash install.sh --port 8080          # use a different port
+      sudo bash install.sh --dir /var/www/ledg  # install somewhere else
+      sudo bash install.sh --data /var/lib/mll  # store data outside web root
+
+  Prefer to do it by hand instead? The manual steps are below.
+
+----------------------------------------------------------------
+ STEP 1 — Install Apache + PHP (if not already installed)
+----------------------------------------------------------------
+Ubuntu / Debian:
+  sudo apt update
+  sudo apt install -y apache2 php libapache2-mod-php
+
+RHEL / CentOS / Rocky / Alma:
+  sudo dnf install -y httpd php
+  sudo systemctl enable --now httpd
+
+----------------------------------------------------------------
+ STEP 2 — Copy the app into the web folder
+----------------------------------------------------------------
+  sudo mkdir -p /var/www/html/ledger
+  sudo cp -r index.html api.php seed.json data /var/www/html/ledger/
+
+Make the data folder writable by the web-server user
+(www-data on Ubuntu/Debian, apache on RHEL):
+  sudo chown -R www-data:www-data /var/www/html/ledger/data      # Ubuntu/Debian
+  # sudo chown -R apache:apache   /var/www/html/ledger/data      # RHEL
+  sudo chmod -R 775 /var/www/html/ledger/data
+
+----------------------------------------------------------------
+ STEP 3 — Make Apache listen on port 81
+----------------------------------------------------------------
+Ubuntu/Debian — edit /etc/apache2/ports.conf, add a line:
+  Listen 81
+RHEL — edit /etc/httpd/conf/httpd.conf, add:
+  Listen 81
+
+(Optional) serve the app as its own site on port 81. Create a virtual host:
+  Ubuntu/Debian: /etc/apache2/sites-available/ledger.conf
+  RHEL:          /etc/httpd/conf.d/ledger.conf
+
+  <VirtualHost *:81>
+      DocumentRoot /var/www/html/ledger
+      <Directory /var/www/html/ledger>
+          AllowOverride All
+          Require all granted
+      </Directory>
+  </VirtualHost>
+
+Ubuntu/Debian only — enable the site:
+  sudo a2ensite ledger
+
+----------------------------------------------------------------
+ STEP 4 — Open the firewall + restart Apache
+----------------------------------------------------------------
+  sudo ufw allow 81/tcp                      # Ubuntu/Debian (if ufw is on)
+  # sudo firewall-cmd --permanent --add-port=81/tcp && sudo firewall-cmd --reload   # RHEL
+
+  sudo systemctl restart apache2             # Ubuntu/Debian
+  # sudo systemctl restart httpd             # RHEL
+
+----------------------------------------------------------------
+ STEP 5 — Open it
+----------------------------------------------------------------
+  With a virtual host:   http://<server-ip>:81/
+  Without a vhost:       http://<server-ip>:81/ledger/
+
+Anyone in the company on the same network can open that URL. All edits are
+shared and saved on the server automatically; open pages refresh within ~15s.
+
+----------------------------------------------------------------
+ NOTES
+----------------------------------------------------------------
+* Store data outside the web root (optional, more secure): edit api.php and set
+     $DATA_DIR = '/var/lib/morepen-ledger';
+  then:  sudo mkdir -p /var/lib/morepen-ledger
+         sudo chown -R www-data:www-data /var/lib/morepen-ledger   (or apache:apache)
+
+* Backups: every save keeps a timestamped copy under data/backups/
+  (last 30). To restore, copy one back to data/ledger.json.
+
+* Re-seeding: the app loads seed.json ONLY when data/ledger.json doesn't exist
+  yet. Once real data is saved, seed.json is ignored.
+================================================================

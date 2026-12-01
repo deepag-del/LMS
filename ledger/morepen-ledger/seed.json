@@ -1,0 +1,2218 @@
+{
+  "settings": {
+    "gstRate": 18,
+    "tdsRate": 10
+  },
+  "customers": [
+    {
+      "id": "mll",
+      "name": "MLL"
+    }
+  ],
+  "departments": [
+    {
+      "id": "api",
+      "name": "API"
+    },
+    {
+      "id": "ssd",
+      "name": "SSD"
+    },
+    {
+      "id": "nce",
+      "name": "NCE"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "sno": 15,
+      "name": "Resmetirom",
+      "serviceDescription": "ANDA support",
+      "projectType": "ANDA filing",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 40,
+          "id": "p1-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": 0,
+          "id": "p1-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 1000000,
+          "paymentNo": 3,
+          "pct": 5,
+          "id": "p1-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 0,
+          "id": "p1-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p1-2025-12"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 0,
+          "paymentNo": 5,
+          "pct": 20,
+          "id": "p1-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p1-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p2",
+      "sno": 1,
+      "name": "Linagliptin",
+      "serviceDescription": "KSM2 Synthesis",
+      "projectType": "Backward integration",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-04",
+          "label": "Apr 25",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": 50,
+          "id": "p2-2025-04"
+        },
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 10,
+          "id": "p2-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 10,
+          "id": "p2-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p2-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p2-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": 0,
+          "id": "p2-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 8,
+          "pct": 5,
+          "id": "p2-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 9,
+          "pct": 0,
+          "id": "p2-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 10,
+          "pct": 10,
+          "id": "p2-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 0,
+          "paymentNo": null,
+          "pct": 0,
+          "id": "p2-2026-01"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p3",
+      "sno": 2,
+      "name": "Linagliptin",
+      "serviceDescription": "KSM1 Synthesis",
+      "projectType": "Backward integration",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-04",
+          "label": "Apr 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 50,
+          "id": "p3-2025-04"
+        },
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 10,
+          "id": "p3-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 10,
+          "id": "p3-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 30,
+          "id": "p3-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 3000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p3-2025-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p4",
+      "sno": 3,
+      "name": "MK",
+      "serviceDescription": "Montelukast Synthesis",
+      "projectType": "Optimize process",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-04",
+          "label": "Apr 25",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": 10,
+          "id": "p4-2025-04"
+        },
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 30,
+          "id": "p4-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 0,
+          "id": "p4-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 0,
+          "paymentNo": 0,
+          "pct": 0,
+          "id": "p4-2025-07"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p5",
+      "sno": 4,
+      "name": "Bilastine",
+      "serviceDescription": "Bilastine Synthesis",
+      "projectType": "Cost reduction",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-04",
+          "label": "Apr 25",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": 30,
+          "id": "p5-2025-04"
+        },
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 20,
+          "id": "p5-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 10,
+          "id": "p5-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p5-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p5-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": 0,
+          "id": "p5-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 8,
+          "pct": 0,
+          "id": "p5-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 9,
+          "pct": 0,
+          "id": "p5-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 10,
+          "pct": 25,
+          "id": "p5-2025-12"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p6",
+      "sno": 5,
+      "name": "Bilastine",
+      "serviceDescription": "KSM 2 Synthesis",
+      "projectType": "Backward integration",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-04",
+          "label": "Apr 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 30,
+          "id": "p6-2025-04"
+        },
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": null,
+          "id": "p6-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 20,
+          "id": "p6-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p6-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p6-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": 5,
+          "id": "p6-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 8,
+          "pct": 0,
+          "id": "p6-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 9,
+          "pct": 0,
+          "id": "p6-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 10,
+          "pct": 5,
+          "id": "p6-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p6-2026-01"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p7",
+      "sno": 6,
+      "name": "Resmetirom",
+      "serviceDescription": "Solid state chemistry",
+      "projectType": "Polymorph Development & Patent Transfer",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-04",
+          "label": "Apr 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 30,
+          "id": "p7-2025-04"
+        },
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 10,
+          "id": "p7-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 10,
+          "id": "p7-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p7-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p7-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p7-2025-09"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 0,
+          "paymentNo": 7,
+          "pct": 25,
+          "id": "p7-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 1500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p7-2026-01"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "ssd"
+    },
+    {
+      "id": "p8",
+      "sno": 7,
+      "name": "Tegoprazan",
+      "serviceDescription": "KSM1 24 (N-2) Synthesis",
+      "projectType": "Cost reduction with backward integration",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": 20,
+          "id": "p8-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 20,
+          "id": "p8-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 1000000,
+          "paymentNo": 4,
+          "pct": 10,
+          "id": "p8-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p8-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p8-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 1500000,
+          "paymentNo": 0,
+          "pct": 5,
+          "id": "p8-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 0,
+          "paymentNo": 0,
+          "pct": 0,
+          "id": "p8-2025-11"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 0,
+          "paymentNo": 6,
+          "pct": 10,
+          "id": "p8-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p8-2026-02"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p9",
+      "sno": 8,
+      "name": "MT6",
+      "serviceDescription": "KSM Synthesis",
+      "projectType": "Cost reduction with backward integration",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 30,
+          "id": "p9-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 10,
+          "id": "p9-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 0,
+          "pct": 0,
+          "id": "p9-2025-07"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p10",
+      "sno": 9,
+      "name": "Linagliptin",
+      "serviceDescription": "Linagliptin Synthesis – Strategy 2 (amt changed in nov25, pre 30L-vij)",
+      "projectType": "To Optimize the Linagliptin process an alternative route",
+      "totalBudget": 7500000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "enhanced due to complexity & no. of steps; changed in apr26",
+      "invoices": [
+        {
+          "month": "2025-05",
+          "label": "May 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 50,
+          "id": "p10-2025-05"
+        },
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 10,
+          "id": "p10-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 10,
+          "id": "p10-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p10-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 10,
+          "id": "p10-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": 5,
+          "id": "p10-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 1000000,
+          "paymentNo": 8,
+          "pct": 0,
+          "id": "p10-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 9,
+          "pct": 5,
+          "id": "p10-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": 0,
+          "id": "p10-2026-01"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p10-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 500000,
+          "paymentNo": 11,
+          "pct": null,
+          "id": "p10-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 12,
+          "pct": null,
+          "id": "p10-2026-06"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p11",
+      "sno": 10,
+      "name": "TEAD - NCE (NCE Oncology - T1)",
+      "serviceDescription": "NCE molecule development upto preclinical stage",
+      "projectType": "",
+      "totalBudget": 150000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 5000000,
+          "paymentNo": 2,
+          "pct": null,
+          "id": "p11-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 3000000,
+          "paymentNo": 0,
+          "pct": 5,
+          "id": "p11-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 0,
+          "paymentNo": 3,
+          "pct": 2.5,
+          "id": "p11-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 4100000,
+          "paymentNo": 0,
+          "pct": 0,
+          "id": "p11-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 0,
+          "paymentNo": 0,
+          "pct": 0,
+          "id": "p11-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 0,
+          "paymentNo": 0,
+          "pct": 0,
+          "id": "p11-2025-11"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 2000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p11-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "nce"
+    },
+    {
+      "id": "p12",
+      "sno": 11,
+      "name": "Linagliptin",
+      "serviceDescription": "Linagliptin Synthesis – Strategy 1",
+      "projectType": "Cost Reduction / Process Optimization Projects (Existing ROS)",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-06",
+          "label": "Jun 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 25,
+          "id": "p12-2025-06"
+        },
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 1750000,
+          "paymentNo": 2,
+          "pct": 75,
+          "id": "p12-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 3750000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p12-2025-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p13",
+      "sno": 12,
+      "name": "Edoxaban",
+      "serviceDescription": "KSM Synthesis (EDN02)",
+      "projectType": "Cost Reduction with backward integration",
+      "totalBudget": 7500000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "enhanced due to complexity & no. of steps; changed in apr26",
+      "invoices": [
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p13-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 10,
+          "id": "p13-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 10,
+          "id": "p13-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 1500000,
+          "paymentNo": 4,
+          "pct": 5,
+          "id": "p13-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p13-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 10,
+          "id": "p13-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 1000000,
+          "paymentNo": 7,
+          "pct": 5,
+          "id": "p13-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p13-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": 8,
+          "pct": 5,
+          "id": "p13-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p13-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 500000,
+          "paymentNo": 9,
+          "pct": null,
+          "id": "p13-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 10,
+          "pct": null,
+          "id": "p13-2026-06"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p14",
+      "sno": 13,
+      "name": "Bempedoic Acid HOLD",
+      "serviceDescription": "KSM Synthesis",
+      "projectType": "Polymorph Development & Patent Transfer",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-07",
+          "label": "Jul 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p14-2025-07"
+        },
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 10,
+          "id": "p14-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 5,
+          "id": "p14-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 5,
+          "id": "p14-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p14-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p14-2025-12"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": null,
+          "pct": 60,
+          "id": "p14-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p15",
+      "sno": 14,
+      "name": "Sitagliptin",
+      "serviceDescription": "ANDA support",
+      "projectType": "ANDA filing",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 60,
+          "id": "p15-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": 0,
+          "id": "p15-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 1000000,
+          "paymentNo": 3,
+          "pct": 5,
+          "id": "p15-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 0,
+          "id": "p15-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p15-2025-12"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 0,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p15-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 1000000,
+          "paymentNo": 5,
+          "pct": 10,
+          "id": "p15-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p15-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p15-2026-05"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p16",
+      "sno": 16,
+      "name": "Montelukast HOLD",
+      "serviceDescription": "Montelukast new ROS",
+      "projectType": "To optimize the Montelukast process an alternative new route",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-08",
+          "label": "Aug 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p16-2025-08"
+        },
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 0,
+          "id": "p16-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 0,
+          "id": "p16-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 0,
+          "id": "p16-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p16-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p16-2026-01"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p17",
+      "sno": 17,
+      "name": "Dapagliflozin HOLD",
+      "serviceDescription": "Dapagliflozin Synthesis",
+      "projectType": "Dapagliflozin Synthesis",
+      "totalBudget": 5000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p17-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 5,
+          "id": "p17-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 0,
+          "id": "p17-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p17-2025-12"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p18",
+      "sno": 18,
+      "name": "Mitapivat sulfate",
+      "serviceDescription": "Mitapivat sulfate synthesis (DMF filing)",
+      "projectType": "DMF filing",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for may26",
+      "invoices": [
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p18-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 5,
+          "id": "p18-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 0,
+          "id": "p18-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 15,
+          "id": "p18-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 1000000,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p18-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p18-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": null,
+          "id": "p18-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p18-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 500000,
+          "paymentNo": 8,
+          "pct": null,
+          "id": "p18-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 9,
+          "pct": null,
+          "id": "p18-2026-06"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p18-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p18-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p19",
+      "sno": 19,
+      "name": "Pitolisant HCI",
+      "serviceDescription": "Pitolisant HCI synthesis (DMF filing)",
+      "projectType": "DMF filing",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for may26",
+      "invoices": [
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p19-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 5,
+          "id": "p19-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 0,
+          "id": "p19-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 15,
+          "id": "p19-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 1000000,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p19-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p19-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": null,
+          "id": "p19-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p19-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 1000000,
+          "paymentNo": 8,
+          "pct": null,
+          "id": "p19-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 9,
+          "pct": null,
+          "id": "p19-2026-06"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 2000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p19-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p19-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p20",
+      "sno": 20,
+      "name": "Seladelpar Iysine",
+      "serviceDescription": "Seladelpar Iysine synthesis (DMF filing)",
+      "projectType": "DMF filing",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for july26",
+      "invoices": [
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p20-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 0,
+          "id": "p20-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 5,
+          "id": "p20-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 5,
+          "id": "p20-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 1000000,
+          "paymentNo": 5,
+          "pct": 5,
+          "id": "p20-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 500000,
+          "paymentNo": 6,
+          "pct": 5,
+          "id": "p20-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 500000,
+          "paymentNo": 7,
+          "pct": 5,
+          "id": "p20-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p20-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 1000000,
+          "paymentNo": 8,
+          "pct": null,
+          "id": "p20-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 9,
+          "pct": null,
+          "id": "p20-2026-06"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p20-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p20-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p21",
+      "sno": 21,
+      "name": "Sparsentan",
+      "serviceDescription": "Sparsentan synthesis",
+      "projectType": "DMF filing",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for jun26",
+      "invoices": [
+        {
+          "month": "2025-09",
+          "label": "Sep 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p21-2025-09"
+        },
+        {
+          "month": "2025-10",
+          "label": "Oct 25",
+          "amount": 500000,
+          "paymentNo": 2,
+          "pct": 0,
+          "id": "p21-2025-10"
+        },
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 500000,
+          "paymentNo": 3,
+          "pct": 5,
+          "id": "p21-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 500000,
+          "paymentNo": 4,
+          "pct": 0,
+          "id": "p21-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 500000,
+          "paymentNo": 5,
+          "pct": 0,
+          "id": "p21-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p21-2026-02"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 7,
+          "pct": null,
+          "id": "p21-2026-06"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p21-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p21-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p22",
+      "sno": 22,
+      "name": "NCE Oncology - M1",
+      "serviceDescription": "NCE projects development",
+      "projectType": "",
+      "totalBudget": 150000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2025-11",
+          "label": "Nov 25",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 2.5,
+          "id": "p22-2025-11"
+        },
+        {
+          "month": "2025-12",
+          "label": "Dec 25",
+          "amount": 3750000,
+          "paymentNo": 2,
+          "pct": 2,
+          "id": "p22-2025-12"
+        },
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 3750000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p22-2026-01"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "nce"
+    },
+    {
+      "id": "p23",
+      "sno": null,
+      "name": "NCE Diabetes - L1",
+      "serviceDescription": "",
+      "projectType": "",
+      "totalBudget": 150000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 2,
+          "id": "p23-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 3000000,
+          "paymentNo": 2,
+          "pct": 3,
+          "id": "p23-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 5500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p23-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "nce"
+    },
+    {
+      "id": "p24",
+      "sno": 23,
+      "name": "Finerenine",
+      "serviceDescription": "Solid state chemistry",
+      "projectType": "",
+      "totalBudget": 7000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for may26",
+      "invoices": [
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": null,
+          "id": "p24-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p24-2026-02"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p24-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p24-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "ssd"
+    },
+    {
+      "id": "p25",
+      "sno": 24,
+      "name": "Mitapivat SSC",
+      "serviceDescription": "Solid state chemistry",
+      "projectType": "",
+      "totalBudget": 7000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for may26",
+      "invoices": [
+        {
+          "month": "2026-01",
+          "label": "Jan 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 0,
+          "id": "p25-2026-01"
+        },
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 1500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p25-2026-02"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p25-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p25-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "ssd"
+    },
+    {
+      "id": "p26",
+      "sno": 25,
+      "name": "Seladelpar Salt",
+      "serviceDescription": "Solid state chemistry",
+      "projectType": "",
+      "totalBudget": 7000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for may26",
+      "invoices": [
+        {
+          "month": "2026-02",
+          "label": "Feb 26",
+          "amount": 1500000,
+          "paymentNo": 2,
+          "pct": 0,
+          "id": "p26-2026-02"
+        },
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p26-2026-03"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p26-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p26-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "ssd"
+    },
+    {
+      "id": "p27",
+      "sno": 26,
+      "name": "Osimertinib mesylate",
+      "serviceDescription": "Osimertinib mesylate (DMF filing)",
+      "projectType": "",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p27-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p28",
+      "sno": 27,
+      "name": "Lanifibranor",
+      "serviceDescription": "Lanifibranor (DMF filing)",
+      "projectType": "",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "hold",
+      "notes": "HOLD",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 500000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p28-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p29",
+      "sno": 28,
+      "name": "Rimegepant Hemi sulfate",
+      "serviceDescription": "Rimegepant Hemi sulfate (DMF filing)",
+      "projectType": "",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for apr26",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p29-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": null,
+          "id": "p29-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 1000000,
+          "paymentNo": 3,
+          "pct": null,
+          "id": "p29-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 4,
+          "pct": null,
+          "id": "p29-2026-06"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 2000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p29-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p29-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p30",
+      "sno": 29,
+      "name": "Brensocatib",
+      "serviceDescription": "Brensocatib (DMF filing)",
+      "projectType": "",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "hold",
+      "notes": "HOLD; changes done\n for apr26",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p30-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": 2,
+          "pct": null,
+          "id": "p30-2026-04"
+        },
+        {
+          "month": "2026-05",
+          "label": "May 26",
+          "amount": 1000000,
+          "paymentNo": 3,
+          "pct": null,
+          "id": "p30-2026-05"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 4,
+          "pct": null,
+          "id": "p30-2026-06"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p31",
+      "sno": 30,
+      "name": "Relugolix",
+      "serviceDescription": "Relugolix (DMF filing)",
+      "projectType": "",
+      "totalBudget": 12000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "changes done\n for apr26",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p31-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p31-2026-04"
+        },
+        {
+          "month": "2026-06",
+          "label": "Jun 26",
+          "amount": 1000000,
+          "paymentNo": 3,
+          "pct": null,
+          "id": "p31-2026-06"
+        },
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p31-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p31-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p32",
+      "sno": 31,
+      "name": "505 b2 - antiviral",
+      "serviceDescription": "NDA Filing with Phase 3",
+      "projectType": "",
+      "totalBudget": 50000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p32-2026-03"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p33",
+      "sno": 32,
+      "name": "Ozanimod hydrochloride",
+      "serviceDescription": "DMF filing - moved to MLL",
+      "projectType": "",
+      "totalBudget": 10000000,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2026-03",
+          "label": "Mar 26",
+          "amount": 0,
+          "paymentNo": 1,
+          "pct": 10,
+          "id": "p33-2026-03"
+        },
+        {
+          "month": "2026-04",
+          "label": "Apr 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p33-2026-04"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "api"
+    },
+    {
+      "id": "p34",
+      "sno": 33,
+      "name": "Resmetirom",
+      "serviceDescription": "ASD - Solid state chemistry",
+      "projectType": "",
+      "totalBudget": 0,
+      "incentive": 0,
+      "status": "active",
+      "notes": "",
+      "invoices": [
+        {
+          "month": "2026-07",
+          "label": "Jul 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p34-2026-07"
+        },
+        {
+          "month": "2026-08",
+          "label": "Aug 26",
+          "amount": 1000000,
+          "paymentNo": null,
+          "pct": null,
+          "id": "p34-2026-08"
+        }
+      ],
+      "customerId": "mll",
+      "departmentId": "ssd"
+    }
+  ]
+}
